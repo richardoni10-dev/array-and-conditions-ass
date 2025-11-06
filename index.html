@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+             //    Answer 1
+    const numbers = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100];
+    const doubleNumbers = numbers.map(num => num * 2);
+    console.log(doubleNumbers);
+
+                //   Answer 2
+      let studentScores = [45, 67, 89, 34, 90, 76, 54];
+      let sortScores = studentScores.filter(score => score > 60);
+      console.log(sortScores); 
+
+                 // Answer 3
+      let classScores = [45, 67, 89, 34, 90, 76, 54];
+      let  latestScore = classScores.reduce((sum, scores) => sum + scores, 0);
+      console.log(latestScore);
+      
+      
+                 // Answer 4
+       let fruit = ['apple', 'banana', 'mango', 'orange', 'pear'];
+       let firstThree = fruit.slice(0, 3);
+       console.log(firstThree);
+
+                //Answer 5
+         let fruitArray = ['apple', 'banana', 'mango', 'orange', 'pear'];
+       let removeFruit = fruitArray.splice(2, 1, 'grapes' );
+       console.log(removeFruit);
+
+
+                 // Answer 6
+          let upperScores = [45, 67, 89, 34, 90, 76, 54] ;
+          let bestScores = upperScores.find(high => high > 80 );
+          console.log(bestScores);
+          
+              // Answer 7
+      let eachFruit =   ['apple', 'banana', 'mango', 'orange', 'pear'];      
+       let allFruit = eachFruit.forEach(fruit => {
+        console.log(fruit.toUpperCase());
+       });
+
+               // Answer 8
+    let arrOfNames = ['john', 'jake', 'mark', 'mary'];
+    let checkNames = arrOfNames.includes('mark');
+    console.log(checkNames);
+    
+             // Answer 9
+           let numArr = [45, 67, 89, 34, 90, 76, 54] ;
+          let calculate = numArr.sort((a, b) => a - b);
+          console.log(calculate);
+          
+             // Answer 10
+       let colors1 = ['red', 'blue'];
+       let colors2 = ['green', 'yellow'];
+       let combinedColors = colors1.concat(colors2);
+       console.log(combinedColors);
+       
+            // Part A Answer
+
+
+
+
+
+
+            // Part A 2
+      let age = prompt("please enter age");
+      let userAge = Number(age);
+      if (userAge < 18) {
+        console.log("you are a minor");
+      }else if (userAge >= 18  && userAge <= 59) {
+        console.log("you are an adult");
+      }else {
+        console.log("you are a senior citizen");
+      }
+
+               //part A 3
+      let digit = 5;
+      if(digit % 2 === 0) {
+        console.log("even number")
+      }else {
+        console.log("odd number")
+      }
+
+            //Part A 4
+     let examGrade = prompt("Enter your Score");
+     if (examGrade >= 90 && examGrade <= 100) {
+      console.log("A");
+     }else if (examGrade >= 80 && examGrade <= 89) {
+      console.log("B");
+     }else if (examGrade >= 70 && examGrade <= 79) {
+      console.log("C");
+     }else if (examGrade >=60 && examGrade <= 69) {
+      console.log("D");
+     }else if (examGrade < 60) {
+      console.log("F");
+     }
+
+            //Part A 5
+   let days = "Sunday"         
+switch (days) {
+  case "Sunday":
+    console.log(0);
+    break;
+  case "Monday":
+    console.log(1);
+    break;
+  case "Tuesday":
+    console.log(2);
+    break;
+  case "Wednesday":
+    console.log(3);
+    break;
+  case "Thursday":
+    console.log(4);
+    break;
+  case "Friday":
+    console.log(5);
+    break;
+  case "Saturday":
+    console.log(6);
+}
+
+              // Part A 6
+let fruits = "apple";
+switch (fruits) {
+  case "apple":
+    console.log("Apple is red");
+    break;
+  case "banana":
+    console.log("Banana is yellow");
+    break;
+  case "orange":
+    console.log("Orange is orange");
+    break;
+  case "unknown fruit":
+    console.log("it is not listed");
+}
+
+           //Part 7
+    let numberss = 17;
+    let figure = numberss > 17 ? "Big Number" : "Small number";
+    console.log(figure);
+    
+         //Part 8
+   let year = 365;
+   let leap = year % 4 ===0 ? "Year" : "Leap year"; 
+   console.log(leap); 
+   
+             //Part 9
+    let balance = 3000;
+    if (balance >= 3000){
+      console.log("Withdrawal Successfull")
+    } else {("Insufficent Balance")} 
+    
+            //Part 10
+    let traffic = "red";
+    switch("traffic"){
+      case "red":
+      console.log("stop");
+      break;
+      case "yellow":
+      console.log("get ready");
+      break;
+      case "green":
+      console.log("go");
+      break;
+      default:
+      console.log("invalid color")   
+    }        
+
+
+
+   </script> 
+</body>
+</html>
